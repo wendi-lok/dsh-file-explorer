@@ -1,0 +1,7 @@
+# dsh-file-explorer — bundle patch layer (applied when the package is added to
+# a profile's `dsh.profile.bundles`, or by the dsh-market installer).
+# Registers the plugin row; the browser half is picked up automatically from
+# the `dsh.client` declaration in package.json.
+- insert:
+    - id: file-explorer
+      name: dsh-file-explorer
